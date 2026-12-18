@@ -1,0 +1,5 @@
+.env
+storage/*.pdf
+storage/covers/*
+!storage/.gitkeep
+!storage/covers/.gitkeep
